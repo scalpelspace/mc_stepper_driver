@@ -10,11 +10,11 @@ the [`mc_stepper`](https://github.com/scalpelspace/mc_stepper) firmware.
 
 <!-- TOC -->
 * [mc_stepper_driver](#mc_stepper_driver)
-  * [1 Overview](#1-overview)
-  * [2 CAN Bus Drivers](#2-can-bus-drivers)
-  * [3 CAN Bus Messages](#3-can-bus-messages)
-    * [3.1 Message Table](#31-message-table)
-    * [3.2 Muxed Setpoint (`command_stepper`)](#32-muxed-setpoint-command_stepper)
+    * [1 Overview](#1-overview)
+    * [2 CAN Bus Drivers](#2-can-bus-drivers)
+    * [3 CAN Bus Messages](#3-can-bus-messages)
+        * [3.1 Message Table](#31-message-table)
+        * [3.2 Muxed Setpoint (`command_stepper`)](#32-muxed-setpoint-command_stepper)
 <!-- TOC -->
 
 </details>
